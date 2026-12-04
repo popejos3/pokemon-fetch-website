@@ -16,7 +16,53 @@
     <input type="text" id = "pokemonName" placeholder="Enter Pokemon Name">
     <button onclick="fetchData()">Fetch Pokemon</button>
 
-    <img src="" alt="Pokemon Sprite" id="pokemonSprite" style="display: block">
+    <div class="pokemon-card" id="pokemonInfo">
+
+        <h2 id="pokemonTitle">Pokemon Name</h2>
+
+        <p class="pokemon-id" id="pokemonId">#000</p>
+
+        <img src="" alt="Pokemon Sprite" id="pokemonSprite">
+
+        <div class="type-container" id="pokemonTypes">
+            <!-- Types will be generated with JavaScript -->
+        </div>
+
+        <div class="pokemon-details">
+
+            <div class="detail-box">
+                <h4>Height</h4>
+                <p id="pokemonHeight">-</p>
+            </div>
+
+            <div class="detail-box">
+                <h4>Weight</h4>
+                <p id="pokemonWeight">-</p>
+            </div>
+
+            <div class="detail-box">
+                <h4>Abilities</h4>
+                <p id="pokemonAbilities">-</p>
+            </div>
+
+            <div class="detail-box">
+                <h4>Base Experience</h4>
+                <p id="pokemonExperience">-</p>
+            </div>
+
+        </div>
+
+        <div class="stats-container">
+
+            <h3>Base Stats</h3>
+
+            <div id="pokemonStats">
+                <!-- Stats will be generated with JavaScript -->
+            </div>
+
+        </div>
+
+    </div>
 
     <script src="index.js"></script>
   </body>
